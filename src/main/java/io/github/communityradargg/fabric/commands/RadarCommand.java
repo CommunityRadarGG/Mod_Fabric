@@ -270,10 +270,6 @@ public class RadarCommand {
 
         boolean anyPlayerFound = false;
         for (final PlayerInfo playerInfo : clientPacketListener.getOnlinePlayers()) {
-            if (playerInfo.getProfile().id() == null) {
-                continue;
-            }
-
             final Optional<RadarListEntry> listEntryOptional = CommunityRadarMod.getListManager()
                     .getRadarListEntry(playerInfo.getProfile().id());
             if (listEntryOptional.isEmpty()) {
