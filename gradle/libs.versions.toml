@@ -1,7 +1,7 @@
 [versions]
 # Plugins
-fabricLoom = "1.18-SNAPSHOT"
-spotless = "8.10.4"
+fabricLoom = "1.19-SNAPSHOT"
+spotless = "8.12.0"
 
 # Libraries
 minecraft = "26.3"
