@@ -108,11 +108,13 @@ tasks {
             linkSource()
             use()
         }
+    }
 
-        named<Jar>("jar") {
-            from("LICENSE") {
-                rename { "${it}_${archivesBaseName.get()}" }
-            }
+    named<Jar>("jar") {
+        val baseName = archivesBaseName.get()
+
+        from("LICENSE") {
+            rename { "${it}_${baseName}" }
         }
     }
 }
