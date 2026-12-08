@@ -285,10 +285,10 @@ public class RadarListManager {
     }
 
     /**
-     * Gets the json urls for the directory paths.
+     * Gets the JSON urls for the directory paths.
      *
      * @param directoryPath The directory path.
-     * @return Returns a set with all json urls.
+     * @return Returns a set with all JSON urls.
      */
     private @NotNull Set<String> getJsonUrls(final @NotNull String directoryPath) {
         try (final Stream<Path> paths = Files.walk(Paths.get(directoryPath))) {

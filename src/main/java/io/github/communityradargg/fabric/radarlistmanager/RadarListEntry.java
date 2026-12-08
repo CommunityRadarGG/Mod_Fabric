@@ -102,7 +102,7 @@ public class RadarListEntry {
      *
      * @return Returns the expiry days of the entry.
      */
-    @SuppressWarnings("unused") // included - json has this field
+    @SuppressWarnings("unused") // included - JSON has this field
     public int expiryDays() {
         return expiryDays;
     }
